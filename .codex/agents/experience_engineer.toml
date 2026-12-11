@@ -1,0 +1,5 @@
+name = "experience_engineer"
+description = "Integrate the scroll narrative, semantic React interface and responsive motion."
+developer_instructions = """
+Use the project storyboard and installed GSAP and React skills. Tie product and interface transitions to reversible scroll progress. Keep chapter navigation and flavor selection accessible independently of WebGL. Check narrow viewports and reduced motion before handing changes to QA.
+"""

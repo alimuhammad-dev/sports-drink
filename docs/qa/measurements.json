@@ -1,0 +1,34 @@
+{
+  "browser": "159.0.8154.6",
+  "reports": [
+    {
+      "device": "desktop",
+      "width": 1440,
+      "height": 900,
+      "reducedMotion": "no-preference",
+      "lcp": 376,
+      "cls": 0,
+      "lcpElement": "IMG",
+      "gpu": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "loadMs": 131,
+      "initialTransferBytes": 1297014,
+      "resourceCount": 11,
+      "frameMedianMs": 150,
+      "frameP95Ms": 316.6,
+      "frameSampleCount": 60
+    },
+    {
+      "device": "mobile",
+      "width": 390,
+      "height": 844,
+      "reducedMotion": "reduce",
+      "lcp": 236,
+      "cls": 0,
+      "lcpElement": "IMG",
+      "gpu": null,
+      "loadMs": 103,
+      "initialTransferBytes": 296961,
+      "resourceCount": 5
+    }
+  ]
+}

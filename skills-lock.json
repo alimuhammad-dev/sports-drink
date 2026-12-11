@@ -1,0 +1,117 @@
+{
+  "skills": {
+    "emil-design-eng": {
+      "computedHash": "3250d5b9ea1256307417ed83908e40fe9e0878a2b509606b8b5d8dc14aadb0bd",
+      "installMode": "copy",
+      "source": "emilkowalski/skills",
+      "sourceType": "github",
+      "commit": "5feb47473c2b4f0b160c7d82f5361e0669e6864f",
+      "skillPath": "skills/emil-design-eng/SKILL.md"
+    },
+    "frontend-design": {
+      "computedHash": "83485963700bcf11d5bf78118facb301676b69d918fee2e45a95e7f1a2840f6c",
+      "installMode": "copy",
+      "source": "anthropics/skills",
+      "sourceType": "github",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "skillPath": "skills/frontend-design/SKILL.md"
+    },
+    "gsap-core": {
+      "computedHash": "dfc8ba849fa8b81c8cc60964ee2a5fa8db4b2a2611801cf549a5b267b8284fa5",
+      "installMode": "copy",
+      "source": "greensock/gsap-skills",
+      "sourceType": "github",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "skillPath": "skills/gsap-core/SKILL.md"
+    },
+    "gsap-react": {
+      "computedHash": "35fd08f2cbfc945f1a8cdd39e232882a19e27781a4043ee1bc71f65432f03389",
+      "installMode": "copy",
+      "source": "greensock/gsap-skills",
+      "sourceType": "github",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "skillPath": "skills/gsap-react/SKILL.md"
+    },
+    "gsap-scrolltrigger": {
+      "computedHash": "c29c5a0fb1506a7f577fe68282eafc6df14b8d2b8ecd24f1f05836f5a0957b67",
+      "installMode": "copy",
+      "source": "greensock/gsap-skills",
+      "sourceType": "github",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "skillPath": "skills/gsap-scrolltrigger/SKILL.md"
+    },
+    "gsap-timeline": {
+      "computedHash": "622140f48b7aa6bcf2f4d4c050b8fa20effa533688a1650854f5ffc1be169a0b",
+      "installMode": "copy",
+      "source": "greensock/gsap-skills",
+      "sourceType": "github",
+      "commit": "aed9cfd3277740755f6bfc1155c7aa645403b760",
+      "skillPath": "skills/gsap-timeline/SKILL.md"
+    },
+    "threejs-fundamentals": {
+      "computedHash": "268a79c9d3f35bd7deffc65293f4bd1bcc141b496c69b0f67e9886fc28def4b2",
+      "installMode": "copy",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github",
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "skillPath": "skills/threejs-fundamentals/SKILL.md"
+    },
+    "threejs-lighting": {
+      "computedHash": "025264a0e58480fe4a573391d8e7cba119f45ea1a35643a8d938fa44cc8df42e",
+      "installMode": "copy",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github",
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "skillPath": "skills/threejs-lighting/SKILL.md"
+    },
+    "threejs-materials": {
+      "computedHash": "138b23dd0b365bc6ee2f20eebcf1fcfb426b6acaeeda18c57c88039f8628d9aa",
+      "installMode": "copy",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github",
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "skillPath": "skills/threejs-materials/SKILL.md"
+    },
+    "threejs-performance": {
+      "computedHash": "edc078cf2cb729eb4a808ee3c202f4bdbda40a0beb6e34f2cf7b1f5003f11783",
+      "installMode": "copy",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github",
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "skillPath": "skills/threejs-performance/SKILL.md"
+    },
+    "threejs-react-three-fiber": {
+      "computedHash": "68a27f2c540653a732e8339b35a51d135fc26acbd9a4258e02cc301e2290f594",
+      "installMode": "copy",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github",
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "skillPath": "skills/threejs-react-three-fiber/SKILL.md"
+    },
+    "threejs-shaders": {
+      "computedHash": "4ba49c86b4233fb1fb4321509fd7baefaf05fa139c6ce6090a8ef5096616f38d",
+      "installMode": "copy",
+      "source": "CloudAI-X/threejs-skills",
+      "sourceType": "github",
+      "commit": "0e181866f095b5f06d005133876e926515390d95",
+      "skillPath": "skills/threejs-shaders/SKILL.md"
+    },
+    "vercel-react-best-practices": {
+      "computedHash": "7991ed4fbecdac23f47c1a40c243e00a212a9e7f3604db93959b3ae11dffe299",
+      "installMode": "copy",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "skillPath": "skills/react-best-practices/SKILL.md"
+    },
+    "web-design-guidelines": {
+      "computedHash": "5994e4cfd86144903d2ba750f862b9e36af15e3297aac983679e347b99f6cb71",
+      "installMode": "copy",
+      "source": "vercel-labs/agent-skills",
+      "sourceType": "github",
+      "commit": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "skillPath": "skills/web-design-guidelines/SKILL.md"
+    }
+  },
+  "version": 2
+}

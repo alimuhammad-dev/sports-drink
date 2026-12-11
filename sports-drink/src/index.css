@@ -1,0 +1,7 @@
+@import "tailwindcss";
+:root{
+  --font-display: Arial, Helvetica, "Liberation Sans", sans-serif;
+  --font-body: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+  --font-mono: ui-monospace, "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+  font-family:var(--font-body);color:#f4f4ea;background:#141614;font-synthesis:none;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}body{margin:0}a{color:inherit;text-decoration:none}button,a{-webkit-tap-highlight-color:transparent}button{font:inherit;cursor:pointer}a:focus-visible,button:focus-visible{outline:3px solid #e99a32;outline-offset:5px}p,h1,h2,dl,dd{margin:0}::selection{background:#d2fa39;color:#151715}

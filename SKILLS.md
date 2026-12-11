@@ -1,0 +1,20 @@
+# Project skills
+
+Codex discovers these project-level skills in `.agents/skills/`. The source links open the exact revisions reviewed for this workspace.
+
+| Skill | Use it when you need to | Reviewed source |
+| --- | --- | --- |
+| [frontend-design](.agents/skills/frontend-design/SKILL.md) | Shape a page?s visual direction, typography, and composition. | [anthropics/skills](https://github.com/anthropics/skills/tree/c82f95bc9d46711013adb11f692bcd915f559ce0/skills/frontend-design) |
+| [gsap-core](.agents/skills/gsap-core/SKILL.md) | Build responsive tweens and reduced-motion alternatives. | [greensock/gsap-skills](https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-core) |
+| [gsap-timeline](.agents/skills/gsap-timeline/SKILL.md) | Sequence reveals and coordinate overlapping animations. | [greensock/gsap-skills](https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-timeline) |
+| [gsap-react](.agents/skills/gsap-react/SKILL.md) | Scope GSAP animations to React components and clean up on unmount. | [greensock/gsap-skills](https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-react) |
+| [gsap-scrolltrigger](.agents/skills/gsap-scrolltrigger/SKILL.md) | Pin sections or synchronize a timeline with scroll progress. | [greensock/gsap-skills](https://github.com/greensock/gsap-skills/tree/aed9cfd3277740755f6bfc1155c7aa645403b760/skills/gsap-scrolltrigger) |
+| [threejs-fundamentals](.agents/skills/threejs-fundamentals/SKILL.md) | Set up cameras, renderers, transforms, and scene lifecycles. | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-fundamentals) |
+| [threejs-react-three-fiber](.agents/skills/threejs-react-three-fiber/SKILL.md) | Build interactive scenes with Canvas, drei, and frame-loop hooks. | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-react-three-fiber) |
+| [threejs-materials](.agents/skills/threejs-materials/SKILL.md) | Choose surface models and tune roughness, metalness, or transparency. | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-materials) |
+| [threejs-lighting](.agents/skills/threejs-lighting/SKILL.md) | Balance direct light, environment lighting, and shadows. | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-lighting) |
+| [threejs-shaders](.agents/skills/threejs-shaders/SKILL.md) | Create custom vertex displacement or fragment effects. | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-shaders) |
+| [threejs-performance](.agents/skills/threejs-performance/SKILL.md) | Diagnose slow frames, excessive draw calls, and GPU resource growth. | [CloudAI-X/threejs-skills](https://github.com/CloudAI-X/threejs-skills/tree/0e181866f095b5f06d005133876e926515390d95/skills/threejs-performance) |
+| [vercel-react-best-practices](.agents/skills/vercel-react-best-practices/SKILL.md) | Review React rendering, asynchronous work, and bundle size. | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/react-best-practices) |
+| [web-design-guidelines](.agents/skills/web-design-guidelines/SKILL.md) | Audit the interface for keyboard access, focus, forms, and usability. | [vercel-labs/agent-skills](https://github.com/vercel-labs/agent-skills/tree/5a37a6329fbad3666c3207392a6a7c0110e92efb/skills/web-design-guidelines) |
+| [emil-design-eng](.agents/skills/emil-design-eng/SKILL.md) | Polish component interactions, including press feedback, easing, and transition timing. | [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/5feb47473c2b4f0b160c7d82f5361e0669e6864f/skills/emil-design-eng) |
