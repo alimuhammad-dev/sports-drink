@@ -1,0 +1,6 @@
+# Git invokes this from the worktree root. Husky passes the hook's actual path.
+app=$(dirname "$(dirname "$0")")
+if git diff --cached --quiet -- "$app"; then exit 0; else status=$?; fi
+[ "$status" = 1 ] || exit "$status"
+cd "$app"
+exec node scripts/staged.mjs
